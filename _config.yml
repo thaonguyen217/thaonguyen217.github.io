@@ -110,13 +110,15 @@ content:
   - title: Selected Publications # Title for the section
     layout: text # Type of content section (list/text)
     content: |
+      [16] <b>Thao Nguyen</b>, Robert G. Alberstein, Ewa Nowara, Homa MohammadiPeyhani, Holly R. Steach, Sarah A. Robinson, Yuval Shechter, Donald W. Lee, Jason A. Vander Heiden, Franziska Seeger, Andrew Leaver-Fay, Richard Bonneau, Joshua Yao-Yu Lin. [iGC: Antibody Optimization via Reinforcement Learning over a Learned Somatic Hypermutation Prior](https://arxiv.org/abs/2611.05270). <i>preprint arXiv:2611.05270</i>, 2026.
+
       [15] <b>Thao Nguyen</b>, Heng Ji. [SpecOpt: Contact-Diff Reasoning for Agentic Molecule Optimization Toward Binding Specificity](https://arxiv.org/abs/2609.21165). <i>preprint arXiv:2609.21165</i>, 2026.
 
       [14] <b>Thao Nguyen</b>, Saman Shafaei, Zhengyi Zhang, Huimin Zhao, Heng Ji. [EnSol: an environment-aware graph neural network for molecular solubility prediction](https://arxiv.org/abs/2609.21151). <i>preprint arXiv:2609.21151</i>, 2026.
 
       [13] <b>Thao Nguyen</b>, Jeonghwan Kim, Zhenhailong Wang, Heng Ji. [Fraglingo: Molecular Design via Attachment-Aware Autoregressive Fragment Generation](https://arxiv.org/abs/2609.13519). <i>preprint arXiv:2609.13519</i>, 2026.
 
-      [12] <b>Thao Nguyen</b>, Heng Ji. [MolLingo: Molecule-Native Representations for LLM-Powered Scientific Agents](https://arxiv.org/abs/2605.27853). <i>preprint arXiv:2605.27853</i>, 2026.
+      [12] <b>Thao Nguyen</b>, Heng Ji. [MolLingo: Molecule-Native Representations for LLM-Powered Scientific Agents](https://arxiv.org/abs/2605.27853). In <i>Proceedings of the Fifteenth International Conference on Learning Representations (ICLR)</i>, 2027.
 
       [11] <b>Thao Nguyen</b>, Kuan-Hao Huang, Ge Liu, Martin D. Burke, Ying Diao, Heng Ji. [FARM: Enhancing Molecular Representations with Functional Group Awareness](https://arxiv.org/pdf/2410.02082). <i>Transactions on Machine Learning Research</i>, 2026.
 
