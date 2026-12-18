@@ -65,12 +65,11 @@ content:
   - title: Research interests # Title for the section
     layout: text
     content: |
-      My research centers on <mark>agentic AI for scientific discovery</mark>: building LLM-powered agents that design, test, and improve molecules and proteins, with a focus on drug and materials design. Specifically, I am drawn to the following areas:
-      - Agentic AI systems that reason, plan, and use tools for autonomous molecular and protein design
-      - Closed-loop discovery, where agents propose candidates, get feedback from models, simulations, or experiments, and refine them
-      - Recursive self-improvement (RSI): agents and models that improve themselves through reinforcement learning, self-generated data, and their own feedback
-      - Molecule-native representations and foundation models that let LLMs work directly with molecules and proteins
-      - Generation and optimization that stay grounded in synthesizability, structure, and binding specificity
+      I build <mark>AI scientists</mark>: agentic systems that close the loop between hypothesis, design, and experiment, and that get better at discovery the more they discover. My goal is to turn LLMs from assistants that answer questions about science into agents that do science, designing drugs, materials, and antibodies under real-world constraints. My work focuses on:
+      - **Agentic AI for science**: LLM agents that plan, reason, and use tools to design and optimize molecules and proteins end to end.
+      - **Closed-loop discovery**: systems that propose candidates, learn from simulation and experimental feedback, and iterate toward better designs.
+      - **Recursive self-improvement**: agents and models that improve themselves through reinforcement learning, self-generated data, and their own feedback.
+      - **Molecule-native foundation models**: representations that make LLMs fluent in chemistry and biology, grounded in structure, synthesizability, and binding specificity.
 
   - title: Experience # Title for the section
     layout: list # Type of content section (list/text)
