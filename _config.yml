@@ -65,20 +65,19 @@ content:
   - title: Research interests # Title for the section
     layout: text
     content: |
-      My research interests center on combining large language models (LLMs) with graph neural networks (GNNs) to build <mark>agentic AI systems for scientific discovery</mark>, with a focus on drug and materials design. Specifically, I am drawn to the following areas:
-      - LLM-powered agents for autonomous molecular design and optimization
-      - Molecule-native representations and modular chemical language models
-      - Synthesizable and fragment-based molecule generation
-      - Structure-guided optimization for binding specificity and protein design
-      - Foundation models for molecular and protein representation
-      - High-fidelity, interpretable molecular property prediction (e.g., solubility, functional groups)
+      My research centers on <mark>agentic AI for scientific discovery</mark>: building LLM-powered agents that design, test, and improve molecules and proteins, with a focus on drug and materials design. Specifically, I am drawn to the following areas:
+      - Agentic AI systems that reason, plan, and use tools for autonomous molecular and protein design
+      - Closed-loop discovery, where agents propose candidates, get feedback from models, simulations, or experiments, and refine them
+      - Recursive self-improvement (RSI): agents and models that improve themselves through reinforcement learning, self-generated data, and their own feedback
+      - Molecule-native representations and foundation models that let LLMs work directly with molecules and proteins
+      - Generation and optimization that stay grounded in synthesizability, structure, and binding specificity
 
   - title: Experience # Title for the section
     layout: list # Type of content section (list/text)
     content:
     - layout: left
       title: Intern @ Apodex
-      caption: Sep 2026 - Present
+      caption: Sep 2026 - Dec 2026
       description: | # this will include new lines to allow paragraphs
           Working as an intern at Apodex.
     - layout: left
